@@ -511,7 +511,7 @@ categories.forEach(category => {
         let description = document.createElement("p");
         description.textContent = disease[1];
 
-        card.appendChild(name);
+    card.appendChild(name);
 card.appendChild(description);
 
 if (disease[0] === "Paludisme") {
@@ -526,12 +526,16 @@ if (disease[0] === "Paludisme") {
     badge.className = "badge";
     badge.textContent = "Fiche détaillée à venir";
     card.appendChild(badge);
-   grid.appendChild(card); 
 }
 
-    section.appendChild(title);
-    section.appendChild(grid);
-    container.appendChild(section);
+grid.appendChild(card);
+
+});
+
+section.appendChild(title);
+section.appendChild(grid);
+container.appendChild(section);
+
 });
 
 function searchDiseases() {
