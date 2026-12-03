@@ -1,54 +1,297 @@
-<div class="maladie-card">
-    <h2>1. Le paludisme</h2>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <h3>Définition</h3>
+<title>Paludisme | MediCare</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4fa;
+    color: #18364b;
+    line-height: 1.7;
+}
+
+/* EN-TÊTE */
+header {
+    background: linear-gradient(135deg, #00334d, #008fc4);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    color: white;
+}
+
+header p {
+    color: #d5f5ff;
+}
+
+/* NAVIGATION */
+nav {
+    background: #087eaa;
+    padding: 16px;
+    text-align: center;
+    box-shadow: 0 3px 12px #00000020;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+nav a:hover {
+    color: #a9f5ff;
+}
+
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #bcecff, white);
+}
+
+.intro h2 {
+    color: #005b83;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #365b70;
+}
+
+/* CONTENU */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.container h2 {
+    text-align: center;
+    color: #005b83;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* CARTES */
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 25px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #075b8020;
+    border-bottom: 5px solid #00b8a9;
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px #075b8040;
+}
+
+.info-card h3 {
+    color: #007eaa;
+    margin-bottom: 12px;
+}
+
+.info-card p,
+.info-card li {
+    color: #526b7b;
+    font-size: 15px;
+}
+
+.info-card ul {
+    padding-left: 20px;
+}
+
+/* AVERTISSEMENT */
+.avertissement {
+    background: #ffffff;
+    border-left: 6px solid #008fc4;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #075b8020;
+}
+
+.avertissement h3 {
+    color: #005b83;
+    margin-bottom: 10px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background: linear-gradient(135deg, #00334d, #075b80);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #45e0d0;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #e0f5ff;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 35px 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MediCare</h1>
+    <p>Bibliothèque médicale éducative</p>
+</header>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="maladies.html">← Retour aux maladies</a>
+</nav>
+
+<section class="intro">
+    <h2>Le paludisme</h2>
     <p>
-        Le paludisme est une maladie infectieuse causée par des parasites
-        du genre Plasmodium. Il se transmet principalement à l'être humain
-        par la piqûre d'un moustique femelle Anopheles infecté.
+        Découvrez les causes, les modes de transmission,
+        les symptômes, les moyens de prévention et les
+        informations essentielles sur le paludisme.
     </p>
+</section>
 
-    <h3>Causes et transmission</h3>
-    <p>
-        Le paludisme est provoqué par différentes espèces de parasites
-        Plasmodium. La transmission se fait principalement par la piqûre
-        d'un moustique infecté.
-    </p>
+<section class="container">
 
-    <h3>Symptômes</h3>
-    <ul>
-        <li>Fièvre</li>
-        <li>Frissons</li>
-        <li>Maux de tête</li>
-        <li>Fatigue importante</li>
-        <li>Douleurs musculaires</li>
-        <li>Nausées et vomissements</li>
-    </ul>
+    <h2>Comprendre le paludisme</h2>
 
-    <h3>Prévention</h3>
-    <ul>
-        <li>Dormir sous une moustiquaire imprégnée.</li>
-        <li>Éliminer les eaux stagnantes.</li>
-        <li>Utiliser des moyens de protection contre les moustiques.</li>
-        <li>Assainir régulièrement son environnement.</li>
-    </ul>
+    <div class="info-grid">
 
-    <h3>Diagnostic</h3>
-    <p>
-        Le diagnostic repose sur des examens tels que le test de diagnostic
-        rapide (TDR) ou l'examen microscopique du sang.
-    </p>
+        <div class="info-card">
+            <h3>1. Définition</h3>
+            <p>
+                Le paludisme est une maladie infectieuse
+                causée par des parasites du genre
+                Plasmodium. Il est transmis principalement
+                par la piqûre d'un moustique femelle
+                Anopheles infecté.
+            </p>
+        </div>
 
-    <h3>Traitement</h3>
-    <p>
-        Le traitement dépend de l'espèce du parasite et de la gravité
-        de la maladie. Les médicaments antipaludiques doivent être prescrits
-        par un professionnel de santé.
-    </p>
+        <div class="info-card">
+            <h3>2. Causes et transmission</h3>
+            <p>
+                La maladie est provoquée par différentes
+                espèces de parasites Plasmodium.
+                La transmission se fait principalement
+                par la piqûre d'un moustique infecté.
+            </p>
+        </div>
 
-    <p class="avertissement">
-        Attention : une fièvre accompagnée de signes évocateurs du paludisme
-        nécessite une consultation rapide. Le paludisme grave est une urgence
-        médicale.
-    </p>
-      </div>
+        <div class="info-card">
+            <h3>3. Symptômes</h3>
+            <ul>
+                <li>Fièvre</li>
+                <li>Frissons</li>
+                <li>Maux de tête</li>
+                <li>Fatigue importante</li>
+                <li>Douleurs musculaires</li>
+                <li>Nausées et vomissements</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>4. Prévention</h3>
+            <ul>
+                <li>Dormir sous une moustiquaire imprégnée.</li>
+                <li>Éliminer les eaux stagnantes.</li>
+                <li>Utiliser des moyens de protection contre les moustiques.</li>
+                <li>Assainir régulièrement son environnement.</li>
+            </ul>
+        </div>
+
+        <div class="info-card">
+            <h3>5. Diagnostic</h3>
+            <p>
+                Le diagnostic repose sur des examens
+                sanguins, notamment le test de diagnostic
+                rapide (TDR) ou l'examen microscopique
+                du sang.
+            </p>
+        </div>
+
+        <div class="info-card">
+            <h3>6. Traitement</h3>
+            <p>
+                Le traitement dépend de l'espèce du parasite
+                et de la gravité de la maladie.
+                Les médicaments antipaludiques doivent
+                être prescrits par un professionnel de santé.
+            </p>
+        </div>
+
+    </div>
+
+    <div class="avertissement">
+        <h3>⚠️ Information médicale importante</h3>
+        <p>
+            Le paludisme peut devenir grave s'il n'est pas
+            pris en charge rapidement. Une fièvre suspecte
+            nécessite une consultation médicale et un test.
+            Les signes tels que la confusion, les convulsions,
+            les difficultés respiratoires ou l'impossibilité
+            de boire nécessitent une prise en charge urgente.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    <h3>MediCare</h3>
+    <p>Apprendre la médecine, comprendre la santé.</p>
+    <p>© 2026 MediCare - Tous droits réservés.</p>
+    <p>Contenu éducatif ne remplaçant pas une consultation médicale.</p>
+</footer>
+
+</body>
+    </html>
