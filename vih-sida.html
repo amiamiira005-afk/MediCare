@@ -1,192 +1,346 @@
-<!DOCTYPE html>
-<html lang="fr">
+<!DOCTYPE html><html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>VIH/SIDA - MediCare</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            background: #eef5ff;
-            color: #18364b;
-            margin: 0;
-            line-height: 1.7;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0"><title>VIH/SIDA | MediCare</title><style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        header {
-            background: #0756a3;
-            color: white;
-            text-align: center;
-            padding: 25px;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4fa;
+    color: #18364b;
+    line-height: 1.7;
+}
 
-        main {
-            max-width: 900px;
-            margin: 25px auto;
-            padding: 20px;
-        }
+/* EN-TÊTE */
+header {
+    background: linear-gradient(135deg, #00334d, #008fc4);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
 
-        section {
-            background: white;
-            padding: 20px;
-            margin-bottom: 20px;
-            border-radius: 12px;
-        }
+header h1 {
+    font-size: 38px;
+    color: white;
+}
 
-        h2 {
-            color: #0756a3;
-        }
+header p {
+    color: #d5f5ff;
+}
 
-        a {
-            color: #0756a3;
-            text-decoration: none;
-            font-weight: bold;
-        }
+/* NAVIGATION */
+nav {
+    background: #087eaa;
+    padding: 16px;
+    text-align: center;
+}
 
-        footer {
-            background: #0756a3;
-            color: white;
-            text-align: center;
-            padding: 15px;
-        }
-    </style>
-</head>
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
 
-<body>
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #bcecff, white);
+}
 
-<header>
-    <h1>VIH / SIDA</h1>
-    <p>Comprendre, prévenir et mieux vivre avec le VIH</p>
-</header>
+.intro h2 {
+    color: #005b83;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
 
-<main>
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #365b70;
+}
 
-<section>
-    <h2>1. Définition</h2>
+/* CONTENU */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.container > h2 {
+    text-align: center;
+    color: #005b83;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* CARTES VERTICALES */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #075b8020;
+    border-bottom: 5px solid #00b8a9;
+}
+
+.info-card h3 {
+    color: #007eaa;
+    margin-bottom: 12px;
+}
+
+.info-card p,
+.info-card li {
+    color: #526b7b;
+    font-size: 15px;
+}
+
+.info-card ul {
+    padding-left: 22px;
+}
+
+/* AVERTISSEMENT */
+.avertissement {
+    background: white;
+    border-left: 6px solid #008fc4;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #075b8020;
+}
+
+.avertissement h3 {
+    color: #005b83;
+    margin-bottom: 10px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background: linear-gradient(135deg, #00334d, #075b80);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #45e0d0;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #e0f5ff;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 35px 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
+</style></head><body><header>
+    <h1>MediCare</h1>
+    <p>Bibliothèque médicale éducative</p>
+</header><nav>
+    <a href="index.html">Accueil</a>
+    <a href="maladies.html">← Retour aux maladies</a>
+</nav><section class="intro">
+    <h2>Le VIH / SIDA</h2>
     <p>
-        Le VIH (Virus de l'Immunodéficience Humaine) est un virus
-        qui attaque le système immunitaire, notamment les cellules
-        CD4. Sans traitement, l'infection peut évoluer vers le SIDA,
-        qui représente le stade le plus avancé de l'infection.
+        Découvrez les causes, les modes de transmission,
+        les symptômes, les moyens de prévention,
+        le diagnostic, les traitements et les complications
+        liés au VIH/SIDA.
     </p>
-</section>
+</section><section class="container"><h2>Comprendre le VIH/SIDA</h2><div class="info-grid"><div class="info-card">
+    <h3>1. Définition</h3>
+    <p>
+        Le VIH (Virus de l'Immunodéficience Humaine)
+        est un virus qui attaque le système immunitaire,
+        notamment les cellules CD4 qui jouent un rôle
+        essentiel dans la défense de l'organisme.
+    </p>
+    <p>
+        Le SIDA (Syndrome d'Immunodéficience Acquise)
+        représente le stade le plus avancé de l'infection
+        par le VIH, lorsque les défenses immunitaires
+        sont fortement affaiblies.
+    </p>
+</div>
 
-<section>
-    <h2>2. Modes de transmission</h2>
-    <p>Le VIH peut se transmettre par :</p>
+<div class="info-card">
+    <h3>2. Causes et modes de transmission</h3>
+    <p>
+        Le VIH est provoqué par un virus qui peut se
+        transmettre par certains liquides biologiques
+        d'une personne vivant avec le VIH :
+    </p>
     <ul>
-        <li>Les rapports sexuels non protégés avec une personne ayant le VIH sans suppression virale durable.</li>
-        <li>Le contact avec du sang contaminé.</li>
-        <li>Le partage de matériel d'injection contaminé.</li>
-        <li>La transmission de la mère à l'enfant pendant la grossesse, l'accouchement ou l'allaitement.</li>
+        <li>Le sang.</li>
+        <li>Le sperme et le liquide pré-éjaculatoire.</li>
+        <li>Les sécrétions vaginales et rectales.</li>
+        <li>Le lait maternel.</li>
     </ul>
+    <p>
+        La transmission peut survenir lors de rapports
+        sexuels sans protection, du partage de matériel
+        d'injection contaminé ou de la mère à l'enfant
+        pendant la grossesse, l'accouchement ou l'allaitement.
+    </p>
     <p>
         Le VIH ne se transmet pas par les poignées de main,
         les embrassades, les repas partagés ou les moustiques.
     </p>
-</section>
+</div>
 
-<section>
-    <h2>3. Symptômes</h2>
+<div class="info-card">
+    <h3>3. Symptômes</h3>
     <p>
-        Certaines personnes présentent des symptômes ressemblant
-        à ceux de la grippe quelques semaines après l'infection :
+        Les manifestations du VIH peuvent varier selon
+        le stade de l'infection.
     </p>
     <ul>
-        <li>Fièvre</li>
-        <li>Fatigue</li>
-        <li>Maux de gorge</li>
-        <li>Ganglions enflés</li>
-        <li>Éruptions cutanées</li>
+        <li>Fièvre.</li>
+        <li>Fatigue persistante.</li>
+        <li>Maux de gorge.</li>
+        <li>Ganglions lymphatiques enflés.</li>
+        <li>Éruptions cutanées.</li>
+        <li>Sueurs nocturnes.</li>
+        <li>Perte de poids inexpliquée.</li>
+        <li>Infections répétées à un stade avancé.</li>
     </ul>
     <p>
-        Cependant, certaines personnes ne présentent aucun symptôme
-        pendant plusieurs années. Seul un dépistage permet de connaître
-        son statut sérologique.
+        Certaines personnes ne présentent aucun symptôme
+        pendant plusieurs années. Seul un dépistage
+        permet de connaître son statut sérologique.
     </p>
-</section>
+</div>
 
-<section>
-    <h2>4. Prévention</h2>
+<div class="info-card">
+    <h3>4. Prévention</h3>
     <ul>
         <li>Utiliser correctement les préservatifs.</li>
-        <li>Effectuer régulièrement un dépistage du VIH.</li>
-        <li>Ne jamais partager les aiguilles ou objets coupants contaminés.</li>
-        <li>Utiliser des instruments médicaux stérilisés.</li>
-        <li>Se renseigner sur la PrEP (prophylaxie pré-exposition).</li>
+        <li>Effectuer un dépistage du VIH.</li>
+        <li>Ne pas partager les aiguilles ou seringues.</li>
+        <li>Utiliser du matériel médical stérile.</li>
+        <li>Se renseigner sur la PrEP pour les personnes exposées à un risque.</li>
+        <li>Respecter les mesures de prévention de la transmission mère-enfant.</li>
     </ul>
-</section>
+    <p>
+        La PrEP (prophylaxie pré-exposition) est un
+        traitement préventif destiné aux personnes
+        séronégatives exposées à un risque de VIH.
+    </p>
+</div>
 
-<section>
-    <h2>5. Diagnostic</h2>
+<div class="info-card">
+    <h3>5. Diagnostic</h3>
     <p>
-        Le diagnostic repose sur des tests de dépistage du VIH.
-        Il peut s'agir de tests rapides ou d'analyses réalisées
-        en laboratoire.
+        Le diagnostic du VIH repose sur des tests
+        de dépistage réalisés dans un établissement
+        de santé ou un centre de dépistage.
     </p>
+    <ul>
+        <li>Tests rapides de dépistage.</li>
+        <li>Tests sanguins en laboratoire.</li>
+        <li>Tests de confirmation selon les recommandations médicales.</li>
+        <li>Mesure de la charge virale.</li>
+        <li>Comptage des cellules CD4.</li>
+    </ul>
     <p>
-        Un résultat positif doit être confirmé selon les procédures
-        médicales recommandées. Un professionnel de santé peut
-        également demander une mesure de la charge virale et du
-        nombre de cellules CD4.
+        Un résultat positif doit être confirmé selon
+        les procédures médicales en vigueur.
+        Un professionnel de santé accompagne la personne
+        dans les démarches nécessaires.
     </p>
-</section>
+</div>
 
-<section>
-    <h2>6. Traitement</h2>
+<div class="info-card">
+    <h3>6. Traitement</h3>
     <p>
-        Le VIH ne dispose pas actuellement d'un traitement permettant
-        une guérison définitive dans les soins courants. Cependant,
-        les traitements antirétroviraux (ARV) permettent de contrôler
-        efficacement le virus.
+        Le VIH est traité grâce aux médicaments
+        antirétroviraux (ARV), qui empêchent le virus
+        de se multiplier dans l'organisme.
     </p>
     <p>
-        Avec un traitement suivi correctement, une personne vivant
-        avec le VIH peut mener une vie longue et active.
+        Le traitement doit être suivi régulièrement
+        selon les prescriptions médicales.
     </p>
     <p>
-        Une personne ayant une charge virale durablement indétectable
-        ne transmet pas le VIH par voie sexuelle (I = I).
+        Il permet de réduire considérablement la quantité
+        de virus dans le sang et de préserver le système
+        immunitaire.
     </p>
-</section>
+    <p>
+        Une personne ayant une charge virale durablement
+        indétectable ne transmet pas le VIH par voie
+        sexuelle : c'est le principe I = I
+        (Indétectable = Intransmissible).
+    </p>
+    <p>
+        À ce jour, les traitements permettent de contrôler
+        efficacement l'infection, mais ne constituent pas
+        une guérison définitive dans les soins courants.
+    </p>
+</div>
 
-<section>
-    <h2>7. Complications</h2>
+<div class="info-card">
+    <h3>7. Complications possibles</h3>
     <p>
-        Sans traitement, le VIH peut affaiblir progressivement
-        le système immunitaire et entraîner :
+        Sans traitement adapté, l'affaiblissement du
+        système immunitaire peut entraîner :
     </p>
     <ul>
         <li>Des infections opportunistes.</li>
         <li>Certaines formes de cancers.</li>
         <li>Des troubles neurologiques.</li>
+        <li>Une atteinte importante du système immunitaire.</li>
         <li>Une évolution vers le SIDA.</li>
     </ul>
-</section>
-
-<section>
-    <h2>Sources médicales</h2>
-    <ul>
-        <li>Organisation mondiale de la Santé (OMS)</li>
-        <li>ONUSIDA</li>
-        <li>Centers for Disease Control and Prevention (CDC)</li>
-    </ul>
-</section>
-
-<section>
     <p>
-        <strong>Important :</strong> MediCare fournit des informations
-        générales à visée éducative. Cette fiche ne remplace pas
-        une consultation auprès d'un professionnel de santé.
+        Un dépistage précoce et un traitement adapté
+        permettent de réduire considérablement ces risques.
     </p>
-    <a href="maladies.html">← Retour aux maladies</a>
-</section>
+</div>
 
-</main>
+</div><div class="avertissement">
+    <h3>⚠️ Information médicale importante</h3>
+    <p>
+        Le VIH peut être contrôlé efficacement grâce aux
+        traitements antirétroviraux. Le dépistage précoce
+        et la prise en charge médicale sont essentiels.    En cas d'exposition possible au VIH dans les
+    dernières 72 heures, il faut consulter immédiatement
+    un professionnel de santé pour évaluer la nécessité
+    d'un traitement post-exposition (TPE).
+</p>
 
-<footer>
-    <p>© 2026 MediCare - Tous droits réservés</p>
-</footer>
-
-</body>
-  </html>
+</div></section><footer>
+    <h3>MediCare</h3>
+    <p>Apprendre la médecine, comprendre la santé.</p>
+    <p>© 2026 MediCare - Tous droits réservés.</p>
+    <p>Contenu éducatif ne remplaçant pas une consultation médicale.</p>
+</footer></body>
+    </html>
