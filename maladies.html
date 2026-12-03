@@ -514,19 +514,21 @@ categories.forEach(category => {
     card.appendChild(name);
 card.appendChild(description);
 
-if (disease[0] === "Paludisme") {
-    let link = document.createElement("a");
-    link.href = "paludisme.html";
-    link.className = "badge";
-    link.textContent = "Découvrir →";
-    link.style.textDecoration = "none";
-    card.appendChild(link);
-} else {
-    let badge = document.createElement("span");
-    badge.className = "badge";
-    badge.textContent = "Découvrir →";
-    card.appendChild(badge);
-}
+let link = document.createElement("a");
+
+let slug = disease[0]
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "");
+
+link.href = slug + ".html";
+link.className = "badge";
+link.textContent = "Découvrir →";
+link.style.textDecoration = "none";
+
+card.appendChild(link);
 
 grid.appendChild(card);
 
