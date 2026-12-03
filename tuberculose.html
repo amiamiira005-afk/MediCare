@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tuberculose | MediCare</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4fa;
+    color: #18364b;
+    line-height: 1.7;
+}
+
+/* EN-TÊTE */
+header {
+    background: linear-gradient(135deg, #00334d, #008fc4);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 38px;
+    color: white;
+}
+
+header p {
+    color: #d5f5ff;
+}
+
+/* NAVIGATION */
+nav {
+    background: #087eaa;
+    padding: 16px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
+
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #bcecff, white);
+}
+
+.intro h2 {
+    color: #005b83;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #365b70;
+}
+
+/* CONTENU */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
+
+.container > h2 {
+    text-align: center;
+    color: #005b83;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
+
+/* CARTES VERTICALES */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
+
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #075b8020;
+    border-bottom: 5px solid #00b8a9;
+}
+
+.info-card h3 {
+    color: #007eaa;
+    margin-bottom: 12px;
+}
+
+.info-card p,
+.info-card li {
+    color: #526b7b;
+    font-size: 15px;
+}
+
+.info-card ul {
+    padding-left: 22px;
+}
+
+/* AVERTISSEMENT */
+.avertissement {
+    background: white;
+    border-left: 6px solid #008fc4;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #075b8020;
+}
+
+.avertissement h3 {
+    color: #005b83;
+    margin-bottom: 10px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background: linear-gradient(135deg, #00334d, #075b80);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #45e0d0;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #e0f5ff;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 35px 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MediCare</h1>
+    <p>Bibliothèque médicale éducative</p>
+</header>
+
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="maladies.html">← Retour aux maladies</a>
+</nav>
+
+<section class="intro">
+    <h2>La tuberculose</h2>
+    <p>
+        Découvrez les causes, les modes de transmission,
+        les symptômes, les moyens de prévention,
+        le diagnostic et le traitement de la tuberculose.
+    </p>
+</section>
+
+<section class="container">
+
+<h2>Comprendre la tuberculose</h2>
+
+<div class="info-grid">
+
+    <div class="info-card">
+        <h3>1. Définition</h3>
+        <p>
+            La tuberculose est une maladie infectieuse
+            causée par une bactérie appelée
+            Mycobacterium tuberculosis, également connue
+            sous le nom de bacille de Koch.
+
+            Elle touche principalement les poumons,
+            mais peut également atteindre d'autres organes.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>2. Causes et transmission</h3>
+        <p>
+            La tuberculose est provoquée par la bactérie
+            Mycobacterium tuberculosis.
+        </p>
+        <p>
+            Elle se transmet principalement par l'air
+            lorsqu'une personne atteinte de tuberculose
+            pulmonaire contagieuse tousse, éternue ou parle.
+        </p>
+        <p>
+            L'infection tuberculeuse latente ne signifie
+            pas que la personne est malade ou contagieuse.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>3. Symptômes</h3>
+        <ul>
+            <li>Toux persistante.</li>
+            <li>Douleurs thoraciques.</li>
+            <li>Fièvre.</li>
+            <li>Sueurs nocturnes.</li>
+            <li>Fatigue importante.</li>
+            <li>Perte de poids inexpliquée.</li>
+            <li>Perte d'appétit.</li>
+            <li>Parfois, présence de sang dans les crachats.</li>
+        </ul>
+    </div>
+
+    <div class="info-card">
+        <h3>4. Prévention</h3>
+        <ul>
+            <li>Se faire vacciner avec le BCG selon les recommandations sanitaires.</li>
+            <li>Aérer régulièrement les pièces.</li>
+            <li>Consulter rapidement en cas de toux persistante.</li>
+            <li>Respecter les mesures d'hygiène respiratoire.</li>
+            <li>Se faire dépister après une exposition à risque.</li>
+            <li>Respecter les mesures de prévention recommandées par les professionnels de santé.</li>
+        </ul>
+        <p>
+            Le vaccin BCG protège particulièrement les jeunes
+            enfants contre certaines formes graves de tuberculose.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>5. Diagnostic</h3>
+        <p>
+            Le diagnostic de la tuberculose repose sur
+            plusieurs examens médicaux :
+        </p>
+        <ul>
+            <li>Tests moléculaires rapides.</li>
+            <li>Examen microscopique des crachats.</li>
+            <li>Culture des prélèvements biologiques.</li>
+            <li>Radiographie thoracique.</li>
+            <li>Tests de dépistage de l'infection tuberculeuse.</li>
+        </ul>
+        <p>
+            Les examens sont choisis par les professionnels
+            de santé selon la situation du patient.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>6. Traitement</h3>
+        <p>
+            La tuberculose peut généralement être guérie
+            grâce à une association de plusieurs médicaments
+            antituberculeux.
+        </p>
+        <p>
+            Le traitement dure généralement plusieurs mois.
+            Sa durée dépend de la forme de la maladie
+            et de la réponse aux médicaments.
+        </p>
+        <p>
+            Il est essentiel de respecter les prescriptions
+            médicales et de ne jamais interrompre le traitement
+            sans avis médical.
+        </p>
+    </div>
+
+    <div class="info-card">
+        <h3>7. Complications possibles</h3>
+        <ul>
+            <li>Atteinte importante des poumons.</li>
+            <li>Insuffisance respiratoire.</li>
+            <li>Atteinte des méninges.</li>
+            <li>Atteinte des os et de la colonne vertébrale.</li>
+            <li>Atteinte des reins.</li>
+            <li>Propagation de l'infection dans l'organisme.</li>
+        </ul>
+        <p>
+            Un diagnostic et un traitement précoces permettent
+            de réduire le risque de complications.
+        </p>
+    </div>
+
+</div>
+
+<div class="avertissement">
+    <h3>⚠️ Information médicale importante</h3>
+    <p>
+        Une toux persistante, accompagnée de fièvre,
+        de sueurs nocturnes ou d'une perte de poids
+        inexpliquée, nécessite une consultation médicale.
+
+        La tuberculose est une maladie sérieuse,
+        mais elle est généralement guérissable
+        lorsqu'elle est correctement diagnostiquée
+        et traitée.
+    </p>
+</div>
+
+</section>
+
+<footer>
+    <h3>MediCare</h3>
+    <p>Apprendre la médecine, comprendre la santé.</p>
+    <p>© 2026 MediCare - Tous droits réservés.</p>
+    <p>Contenu éducatif ne remplaçant pas une consultation médicale.</p>
+</footer>
+
+</body>
+  </html>
