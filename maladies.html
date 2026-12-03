@@ -511,16 +511,23 @@ categories.forEach(category => {
         let description = document.createElement("p");
         description.textContent = disease[1];
 
-        let badge = document.createElement("span");
-        badge.className = "badge";
-        badge.textContent = "Fiche détaillée à venir";
-
         card.appendChild(name);
-        card.appendChild(description);
-        card.appendChild(badge);
+card.appendChild(description);
 
-        grid.appendChild(card);
-    });
+if (disease[0] === "Paludisme") {
+    let link = document.createElement("a");
+    link.href = "paludisme.html";
+    link.className = "badge";
+    link.textContent = "Voir la fiche →";
+    link.style.textDecoration = "none";
+    card.appendChild(link);
+} else {
+    let badge = document.createElement("span");
+    badge.className = "badge";
+    badge.textContent = "Fiche détaillée à venir";
+    card.appendChild(badge);
+   grid.appendChild(card); 
+}
 
     section.appendChild(title);
     section.appendChild(grid);
