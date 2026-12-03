@@ -1,244 +1,362 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Choléra | MediCare</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Choléra | MediCare</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #eaf4fa;
-            color: #18364b;
-            line-height: 1.7;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        header {
-            background: linear-gradient(135deg, #00334d, #008fc4);
-            color: white;
-            text-align: center;
-            padding: 30px 15px;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #eaf4fa;
+    color: #18364b;
+    line-height: 1.7;
+}
 
-        header h1 {
-            font-size: 30px;
-        }
+/* EN-TÊTE */
+header {
+    background: linear-gradient(135deg, #00334d, #008fc4);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+}
 
-        nav {
-            background: #087eaa;
-            padding: 12px;
-            text-align: center;
-        }
+header h1 {
+    font-size: 38px;
+    color: white;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin: 0 15px;
-            font-weight: bold;
-        }
+header p {
+    color: #d5f5ff;
+}
 
-        .intro {
-            background: linear-gradient(135deg, #bcecff, white);
-            padding: 30px 20px;
-            text-align: center;
-        }
+/* NAVIGATION */
+nav {
+    background: #087eaa;
+    padding: 16px;
+    text-align: center;
+}
 
-        .container {
-            max-width: 1100px;
-            margin: auto;
-            padding: 25px 15px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 12px;
+}
 
-        .info-grid {
-            display: grid;
-            grid-template-columns: 1fr;
-            gap: 20px;
-        }
+/* INTRODUCTION */
+.intro {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #bcecff, white);
+}
 
-        .card {
-            background: white;
-            padding: 22px;
-            border-radius: 16px;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-            border-bottom: 4px solid #087eaa;
-        }
+.intro h2 {
+    color: #005b83;
+    font-size: 34px;
+    margin-bottom: 15px;
+}
 
-        .card h2 {
-            color: #087eaa;
-            margin-bottom: 10px;
-        }
+.intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #365b70;
+}
 
-        .avertissement {
-            background: white;
-            padding: 20px;
-            margin-top: 25px;
-            border-left: 5px solid #087eaa;
-            box-shadow: 0 3px 10px rgba(0,0,0,0.08);
-        }
+/* CONTENU */
+.container {
+    max-width: 1100px;
+    margin: auto;
+    padding: 50px 20px;
+}
 
-        footer {
-            background: linear-gradient(135deg, #00334d, #008fc4);
-            color: white;
-            text-align: center;
-            padding: 20px;
-            margin-top: 30px;
-        }
+.container > h2 {
+    text-align: center;
+    color: #005b83;
+    margin-bottom: 30px;
+    font-size: 30px;
+}
 
-        @media(max-width:600px) {
-            header h1 {
-                font-size: 24px;
-            }
+/* CARTES VERTICALES */
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 25px;
+}
 
-            nav a {
-                display: inline-block;
-                margin: 5px 8px;
-            }
-        }
-    </style>
+.info-card {
+    background: white;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 5px 20px #075b8020;
+    border-bottom: 5px solid #00b8a9;
+}
+
+.info-card h3 {
+    color: #007eaa;
+    margin-bottom: 12px;
+}
+
+.info-card p,
+.info-card li {
+    color: #526b7b;
+    font-size: 15px;
+}
+
+.info-card ul {
+    padding-left: 22px;
+}
+
+/* AVERTISSEMENT */
+.avertissement {
+    background: white;
+    border-left: 6px solid #008fc4;
+    padding: 25px;
+    margin-top: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px #075b8020;
+}
+
+.avertissement h3 {
+    color: #005b83;
+    margin-bottom: 10px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background: linear-gradient(135deg, #00334d, #075b80);
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+footer h3 {
+    color: #45e0d0;
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #e0f5ff;
+    font-size: 14px;
+}
+
+/* MOBILE */
+@media(max-width: 600px) {
+    .intro h2 {
+        font-size: 26px;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    .container {
+        padding: 35px 15px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h1>MediCare</h1>
-        <p>Comprendre les maladies pour mieux protéger sa santé</p>
-    </header>
+<header>
+    <h1>MediCare</h1>
+    <p>Bibliothèque médicale éducative</p>
+</header>
 
-    <nav>
-        <a href="index.html">Accueil</a>
-        <a href="maladies.html">← Retour aux maladies</a>
-    </nav>
+<nav>
+    <a href="index.html">Accueil</a>
+    <a href="maladies.html">← Retour aux maladies</a>
+</nav>
 
-    <section class="intro">
-        <h2>Choléra</h2>
-        <p>Comprendre cette infection intestinale et les moyens de la prévenir.</p>
-    </section>
+<section class="intro">
+    <h2>Le choléra</h2>
+    <p>
+        Découvrez les causes, les modes de transmission,
+        les symptômes, les moyens de prévention,
+        le diagnostic et le traitement du choléra.
+    </p>
+</section>
 
-    <main class="container">
+<section class="container">
 
-        <div class="info-grid">
+<h2>Comprendre le choléra</h2>
 
-            <section class="card">
-                <h2>1. Définition</h2>
-                <p>
-                    Le choléra est une maladie infectieuse intestinale aiguë
-                    provoquée par une bactérie appelée Vibrio cholerae.
-                    Il peut entraîner une diarrhée aqueuse importante et une
-                    déshydratation rapide lorsqu'il n'est pas pris en charge.
-                </p>
-            </section>
+<div class="info-grid">
 
-            <section class="card">
-                <h2>2. Causes et modes de transmission</h2>
-                <p>
-                    Le choléra se transmet principalement par l'ingestion
-                    d'eau ou d'aliments contaminés par la bactérie.
-                </p>
-                <ul>
-                    <li>Consommation d'eau non potable.</li>
-                    <li>Consommation d'aliments contaminés.</li>
-                    <li>Mauvaise hygiène des mains.</li>
-                    <li>Assainissement insuffisant de l'environnement.</li>
-                </ul>
-            </section>
+    <div class="info-card">
+        <h3>1. Définition</h3>
+        <p>
+            Le choléra est une maladie infectieuse intestinale
+            aiguë causée par une bactérie appelée
+            Vibrio cholerae.
 
-            <section class="card">
-                <h2>3. Symptômes</h2>
-                <p>
-                    De nombreuses personnes infectées peuvent ne présenter
-                    que des symptômes légers ou aucun symptôme. Les formes
-                    graves peuvent provoquer :
-                </p>
-                <ul>
-                    <li>Diarrhée aqueuse abondante.</li>
-                    <li>Vomissements.</li>
-                    <li>Crampes musculaires.</li>
-                    <li>Soif intense.</li>
-                    <li>Signes de déshydratation.</li>
-                    <li>Grande faiblesse.</li>
-                </ul>
-            </section>
+            Elle provoque principalement une diarrhée aqueuse
+            qui peut entraîner une déshydratation rapide.
+            Sans prise en charge adaptée, les formes graves
+            peuvent mettre la vie en danger.
+        </p>
+    </div>
 
-            <section class="card">
-                <h2>4. Prévention</h2>
-                <p>Pour prévenir le choléra, il est recommandé de :</p>
-                <ul>
-                    <li>Boire de l'eau potable ou correctement traitée.</li>
-                    <li>Se laver régulièrement les mains avec de l'eau et du savon.</li>
-                    <li>Bien cuire les aliments.</li>
-                    <li>Laver les fruits et légumes avec de l'eau potable.</li>
-                    <li>Utiliser des installations sanitaires adaptées.</li>
-                    <li>Se renseigner auprès des autorités sanitaires sur la vaccination lorsque celle-ci est recommandée.</li>
-                </ul>
-            </section>
+    <div class="info-card">
+        <h3>2. Causes et transmission</h3>
+        <p>
+            Le choléra est provoqué par l'ingestion de la
+            bactérie Vibrio cholerae présente dans de l'eau
+            ou des aliments contaminés.
+        </p>
+        <p>
+            Les principales situations favorisant sa transmission sont :
+        </p>
+        <ul>
+            <li>La consommation d'eau non potable.</li>
+            <li>La consommation d'aliments contaminés.</li>
+            <li>Le manque d'accès à des installations sanitaires adaptées.</li>
+            <li>Une mauvaise hygiène des mains.</li>
+        </ul>
+        <p>
+            La transmission est favorisée par l'insuffisance
+            d'assainissement et la contamination de l'eau
+            et des aliments.
+        </p>
+    </div>
 
-            <section class="card">
-                <h2>5. Diagnostic</h2>
-                <p>
-                    Le diagnostic repose sur l'évaluation des symptômes et,
-                    lorsque cela est possible, sur l'analyse d'un échantillon
-                    de selles afin de rechercher la bactérie responsable.
-                </p>
-            </section>
+    <div class="info-card">
+        <h3>3. Symptômes</h3>
+        <p>
+            Certaines personnes infectées ne présentent aucun
+            symptôme ou développent une forme légère.
+            Les formes graves peuvent provoquer :
+        </p>
+        <ul>
+            <li>Une diarrhée aqueuse abondante.</li>
+            <li>Des vomissements.</li>
+            <li>Des crampes musculaires.</li>
+            <li>Une soif intense.</li>
+            <li>Une grande faiblesse.</li>
+            <li>Des signes importants de déshydratation.</li>
+        </ul>
+        <p>
+            La déshydratation peut apparaître rapidement
+            et nécessite une prise en charge urgente.
+        </p>
+    </div>
 
-            <section class="card">
-                <h2>6. Traitement</h2>
-                <p>
-                    La réhydratation est la base du traitement. Les solutions
-                    de réhydratation orale permettent de remplacer l'eau et
-                    les sels minéraux perdus.
-                </p>
-                <p>
-                    Dans les formes graves, une réhydratation par perfusion
-                    peut être nécessaire. Des antibiotiques peuvent également
-                    être prescrits par un professionnel de santé dans certaines situations.
-                </p>
-                <p>
-                    Une personne présentant une diarrhée aqueuse abondante
-                    doit être prise en charge rapidement dans un centre de santé.
-                </p>
-            </section>
+    <div class="info-card">
+        <h3>4. Prévention</h3>
+        <ul>
+            <li>Boire de l'eau potable ou correctement traitée.</li>
+            <li>Se laver régulièrement les mains avec de l'eau et du savon.</li>
+            <li>Bien cuire les aliments.</li>
+            <li>Laver les fruits et légumes avec de l'eau potable.</li>
+            <li>Utiliser des installations sanitaires adaptées.</li>
+            <li>Éviter la contamination des réserves d'eau.</li>
+            <li>Respecter les recommandations sanitaires concernant la vaccination orale contre le choléra.</li>
+        </ul>
+        <p>
+            L'accès à l'eau potable, à l'assainissement et
+            à une bonne hygiène constitue une protection
+            essentielle contre le choléra.
+        </p>
+    </div>
 
-            <section class="card">
-                <h2>7. Complications</h2>
-                <p>
-                    Sans prise en charge rapide, le choléra peut provoquer :
-                </p>
-                <ul>
-                    <li>Une déshydratation sévère.</li>
-                    <li>Une insuffisance rénale aiguë.</li>
-                    <li>Un état de choc.</li>
-                    <li>Des troubles importants liés à la perte d'eau et de sels minéraux.</li>
-                </ul>
-                <p>
-                    Une prise en charge rapide permet de réduire considérablement
-                    le risque de complications.
-                </p>
-            </section>
+    <div class="info-card">
+        <h3>5. Diagnostic</h3>
+        <p>
+            Le diagnostic repose sur l'évaluation des symptômes
+            et le contexte épidémiologique.
+        </p>
+        <p>
+            Des examens de laboratoire peuvent permettre
+            d'identifier la bactérie responsable à partir
+            d'un échantillon de selles.
+        </p>
+        <ul>
+            <li>Culture des selles.</li>
+            <li>Tests moléculaires selon les possibilités du laboratoire.</li>
+            <li>Tests diagnostiques rapides pour aider à détecter les cas suspects.</li>
+        </ul>
+        <p>
+            Les résultats sont interprétés par les professionnels
+            de santé.
+        </p>
+    </div>
 
-        </div>
+    <div class="info-card">
+        <h3>6. Traitement</h3>
+        <p>
+            La réhydratation constitue la base du traitement
+            du choléra. Elle permet de remplacer l'eau et
+            les sels minéraux perdus à cause de la diarrhée
+            et des vomissements.
+        </p>
+        <ul>
+            <li>Solutions de réhydratation orale pour les personnes pouvant boire.</li>
+            <li>Réhydratation par perfusion dans les formes graves.</li>
+            <li>Surveillance médicale de l'état d'hydratation.</li>
+            <li>Antibiotiques dans certaines situations, sur prescription médicale.</li>
+        </ul>
+        <p>
+            Une personne présentant une diarrhée aqueuse
+            abondante doit être conduite rapidement dans
+            un centre de santé.
+        </p>
+    </div>
 
-        <div class="avertissement">
-            <h2>Important</h2>
-            <p>
-                Cette page présente des informations générales à des fins éducatives.
-                Elle ne remplace pas une consultation médicale, un diagnostic ou
-                un traitement prescrit par un professionnel de santé.
-            </p>
-        </div>
+    <div class="info-card">
+        <h3>7. Complications possibles</h3>
+        <ul>
+            <li>Déshydratation sévère.</li>
+            <li>Insuffisance rénale aiguë.</li>
+            <li>Déséquilibre des sels minéraux dans l'organisme.</li>
+            <li>Baisse importante de la pression artérielle.</li>
+            <li>État de choc dans les formes graves.</li>
+        </ul>
+        <p>
+            Une prise en charge rapide et une réhydratation
+            adaptée permettent de réduire considérablement
+            le risque de complications.
+        </p>
+    </div>
 
-    </main>
+</div>
 
-    <footer>
-        <p>© 2026 MediCare - Tous droits réservés.</p>
-        <p>La santé commence par l'information.</p>
-    </footer>
+<div class="avertissement">
+    <h3>⚠️ Information médicale importante</h3>
+    <p>
+        Une diarrhée aqueuse abondante, accompagnée de
+        vomissements ou de signes de déshydratation,
+        nécessite une prise en charge médicale urgente.
+
+        Le choléra est une maladie sérieuse, mais il peut
+        être traité efficacement grâce à une réhydratation
+        rapide et à des soins adaptés.
+
+        Cette page est destinée à l'information éducative
+        et ne remplace pas une consultation médicale.
+    </p>
+</div>
+
+</section>
+
+<footer>
+    <h3>MediCare</h3>
+    <p>Apprendre la médecine, comprendre la santé.</p>
+    <p>© 2026 MediCare - Tous droits réservés.</p>
+    <p>Contenu éducatif ne remplaçant pas une consultation médicale.</p>
+</footer>
 
 </body>
-  </html>
+        </html>
